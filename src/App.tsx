@@ -4,7 +4,7 @@ import { Settings as SettingsIcon, LayoutDashboard, Pill, LogOut, User as UserIc
 import { motion, AnimatePresence } from 'motion/react';
 import { User } from './types';
 import { api } from './services/api';
-
+ 
 const Chatbot = lazy(() => import('./components/Chatbot'));
 const Login = lazy(() => import('./pages/Login'));
 const Register = lazy(() => import('./pages/Register'));
